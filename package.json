@@ -1,63 +1,62 @@
 {
-	"name": "@heiwa4126/hello",
-	"version": "1.1.11",
-	"description": "NPM package tutorial",
-	"keywords": [
-		"demo",
-		"template",
-		"tutorial"
-	],
-	"homepage": "https://github.com/heiwa4126/npm-hello#readme",
-	"bugs": {
-		"url": "https://github.com/heiwa4126/npm-hello/issues"
-	},
-	"license": "MIT",
-	"author": {
-		"name": "heiwa4126",
-		"email": "heiwa4126@gmail.com"
-	},
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/heiwa4126/npm-hello.git"
-	},
-	"bin": {
-		"heiwa4126-hello": "src/cli.js"
-	},
-	"files": [
-		"package.json",
-		"README.md",
-		"LICENSE",
-		"src/"
-	],
-	"type": "commonjs",
-	"main": "src/index.js",
-	"scripts": {
-		"cli": "node src/cli.js",
-		"linklocal": "bin/linklocal.sh",
-		"ex1": "node ./examples/ex1.js",
-		"ex2": "node ./examples/ex2.js",
-		"test": "tape __tests__/**/*.test.js",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix",
-		"lint:package": "npmPkgJsonLint .",
-		"actionlint": "actionlint .github/**/*.yml",
-		"fix:package": "npm pkg fix",
-		"publish:npmjs": "npm publish --access=public",
-		"prepublishOnly": "node scripts/clean-package.cjs",
-		"postpublish": "node scripts/restore-package.cjs",
-		"pack": "npm run prepublishOnly && npm pack && npm run postpublish"
-	},
-	"devDependencies": {
-		"npm-package-json-lint": "~11.0.0",
-		"tape": "~5.11.0"
-	},
-	"engines": {
-		"node": ">=16"
-	},
-	"ignore": [
-		"**/*.test.js/",
-		"**/.DS_Store",
-		"temp/"
-	]
+  "name": "@heiwa4126/hello",
+  "version": "1.1.11",
+  "description": "NPM package tutorial",
+  "keywords": [
+    "demo",
+    "template",
+    "tutorial"
+  ],
+  "homepage": "https://github.com/heiwa4126/npm-hello#readme",
+  "bugs": {
+    "url": "https://github.com/heiwa4126/npm-hello/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "heiwa4126",
+    "email": "heiwa4126@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heiwa4126/npm-hello.git"
+  },
+  "bin": {
+    "heiwa4126-hello": "src/cli.js"
+  },
+  "files": [
+    "package.json",
+    "README.md",
+    "LICENSE",
+    "src/"
+  ],
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "cli": "node src/cli.js",
+    "linklocal": "bin/linklocal.sh",
+    "ex1": "node ./examples/ex1.js",
+    "ex2": "node ./examples/ex2.js",
+    "test": "node --test",
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "check": "oxfmt && oxlint --fix",
+    "lint:package": "npmPkgJsonLint .",
+    "actionlint": "actionlint .github/**/*.yml",
+    "fix:package": "npm pkg fix",
+    "publish:npmjs": "npm publish --access=public",
+    "prepublishOnly": "node scripts/clean-package.cjs",
+    "postpublish": "node scripts/restore-package.cjs",
+    "pack": "npm run prepublishOnly && npm pack && npm run postpublish"
+  },
+  "devDependencies": {
+    "npm-package-json-lint": "~11.3.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "ignore": [
+    "**/*.test.js/",
+    "**/.DS_Store",
+    "temp/"
+  ]
 }
